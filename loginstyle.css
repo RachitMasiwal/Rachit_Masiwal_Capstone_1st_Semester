@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Added for correct sizing */
+}
+body {
+  font-family: 'Lato', sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5%;
+}
+
+.logo {
+  margin: 0;
+  height: 100px;
+}
+.logo img {
+  height: 50px;
+}
+
+.secure{
+  /* Refactored for Flexbox */
+  width: auto;
+  height: 30px; /* Smaller secure icon for mobile */
+  margin: 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+.txt{
+    display: block;
+    max-width: 450px; 
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 16px;
+    height: auto
+}
+.txt h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.txt p{
+    font-size: 14px;
+    margin-left: 0; /* Resetting fixed margin */
+}
+
+form {
+  margin-top: 25px;
+}
+
+.email{
+    width: 100%;
+    height: 45px;
+    padding: 10px 15px;
+    border: 1px solid gray;
+    border-radius: 22px;
+    margin: 0 0 15px 0; 
+    box-sizing: border-box;
+}
+
+.submit{
+
+    width: 100%;
+    height: 45px;
+    padding: 0;
+    border: none;
+    background-color: #FDBF00;
+    border-radius: 22px;
+    font-weight: 800;
+    font-size: 20px;
+    margin: 0; 
+    line-height: 45px;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .logo img {
+      height: 110px;
+    }
+    .secure {
+      height: 70px;
+    }
+    .txt h1 {
+      font-size: 36px;
+    }
+    .txt p {
+      font-size: 16px;
+    }
+}

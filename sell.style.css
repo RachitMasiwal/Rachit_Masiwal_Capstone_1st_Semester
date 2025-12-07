@@ -1,0 +1,119 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lato", sans-serif;
+}
+
+body {
+  background-color: #e9ecef; /* Slightly darker background than Buy page */
+}
+
+nav {
+  background-color: #333; /* Dark header for Sell page to differentiate */
+  padding: 20px;
+  color: white;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Sell Page Specific Styles */
+.sell-wrapper {
+  display: flex;
+  justify-content: center; /* Horizontally Center */
+  align-items: center;     /* Vertically Center */
+  min-height: 90vh;
+  padding: 40px 20px;
+}
+
+.form-box {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-box h1 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Form Element Styling */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  background: #fafafa;
+}
+
+input:focus, textarea:focus {
+  border-color: #333;
+  outline: none;
+  background: #fff;
+}
+
+/* Layout for Price/Size row */
+/* ... existing styles ... */
+
+/* Layout for Price/Size row */
+.row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; /* Crucial: Allows items to wrap on small screens */
+}
+.half {
+  width: 100%; /* Default to full width for mobile */
+}
+
+/* Desktop Styles (Min-width: 600px) */
+@media (min-width: 600px) {
+  .half {
+    width: 50%; /* Restore half width on desktop */
+  }
+}
+
+/* Button Styling (Different from Buy Page) */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #e74c3c; /* Red/Orange for Action */
+  color: white;
+  border: none;
+  border-radius: 50px; /* Round button */
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #c0392b;
+}

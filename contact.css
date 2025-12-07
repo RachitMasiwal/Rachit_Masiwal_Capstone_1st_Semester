@@ -1,0 +1,43 @@
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+}
+
+/* ... existing styles ... */
+
+.container {
+    width: 90%; /* Full width on mobile/smaller screens */
+    max-width: 800px; /* Added max-width for desktop readability */
+    margin: 40px auto;
+}
+
+/* Desktop Styles (Min-width: 768px) */
+@media (min-width: 768px) {
+  .container {
+      width: 70%; /* Restore 70% width on desktop */
+  }
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+.faq-box h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.faq-box p {
+    margin: 0;
+    color: #555;
+}
