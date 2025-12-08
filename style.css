@@ -165,3 +165,39 @@ footer {
 a{
   text-decoration: none;
 }
+
+/* --- DARK MODE STYLES ADDED FOR COLOR OVERRIDE --- */
+
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #e0e0e0; /* Sets default text color */
+}
+
+body.dark-theme nav,
+body.dark-theme footer {
+    background-color: #2b2b2b;
+}
+
+body.dark-theme a,
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h5,
+body.dark-theme p {
+    color: #e0e0e0; /* Target all general text */
+}
+
+body.dark-theme a.cm {
+    color: #ffffff; /* Brighter white for primary menu links */
+}
+
+body.dark-theme .footer-section h5 {
+    color: #cccccc;
+}
+
+body.dark-theme #search {
+    background-color: #333;
+    border-color: #555;
+    color: #e0e0e0;
+    /* Optional: Invert search icon color for visibility */
+    filter: invert(0.9); 
+}

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="loginstyle.css">
      <link
@@ -16,7 +16,7 @@
 <body>
      <nav>
        <a href="index.html">
-         <img class="logo" src="logo.png" alt="logo" width="auto" height="210px" />
+         <img class="logo" src="logo.png" alt="logo" width="auto" height="110px" />
         </a>
       <img class="secure" src="secure.png" alt="logo" />
     </nav>
@@ -26,14 +26,14 @@
     <h1>Sign-in or create your <br> account</h1>
     <br><br>
     <p>Not sure if you have a GharDekho.Com account? Enter your email and <br>we'll check for you.<br><br>
-    <form>
-    <input class="email" type="email" placeholder="Email" required> <br><br>
+    <form id="loginForm"> <input class="email" type="email" id="userEmail" placeholder="Email" required> <br><br>
     <input type="submit" class="submit" value="Continue">
     </form>
 </p>
     
 </div>
 
+<script src="loginStorage.js"></script>
 
 </body>
 </html>
